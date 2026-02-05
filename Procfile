@@ -1,0 +1,1 @@
+worker: python ping_roles_bot.py
